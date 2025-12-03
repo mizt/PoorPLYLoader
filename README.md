@@ -28,6 +28,10 @@ property uchar alpha
 
 ### Usage
 ```
+#import "PoorPLYLoader.h"
+```
+
+```
 pcl::PointCloud<pcl::PointXYZRGBNormal>::Ptr cloud = PoorPLYLoader(@"./test.ply");
 if(cloud->data()) {
 	NSLog(@"%ld",cloud->size());
