@@ -48,8 +48,8 @@ pcl::PointCloud<pcl::PointXYZRGBNormal>::Ptr PoorPLYLoader(NSString *path) {
                 pcl::PointXYZRGBNormal *point = &cloud->at(n);
                 
                 point->x = *(float *)(data);
-                point->y = *(float *)(data+8);
-                point->z = *(float *)(data+16);
+                point->y = *(float *)(data+4);
+                point->z = *(float *)(data+8);
                 
                 point->normal_x = *(float *)(data+12);
                 point->normal_y = *(float *)(data+16);
